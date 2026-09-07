@@ -7,7 +7,7 @@ export default function Students() {
       <h1>Students</h1>
 
       {students.map((student) => (
-        <Student
+        <StudentCard
           key={student.id}
           id={student.id}
           name={student.name}
