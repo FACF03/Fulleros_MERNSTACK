@@ -1,32 +1,32 @@
 [
   {
     "id": 1,
-    "name": "Juan Dela Cruz",
+    "name": "Fred Fulleros",
     "studentNumber": "2026-001",
     "course": "BSIT",
     "year": 1,
     "section": "A",
     "age": 18,
-    "email": "juan@example.com"
+    "email": "fred@example.com"
   },
   {
     "id": 2,
-    "name": "Maria Santos",
+    "name": "Leah",
     "studentNumber": "2026-002",
     "course": "BSIT",
     "year": 1,
     "section": "A",
     "age": 19,
-    "email": "maria@example.com"
+    "email": "leah@example.com"
   },
   {
     "id": 3,
-    "name": "Pedro Reyes",
+    "name": "Fiona",
     "studentNumber": "2026-003",
     "course": "BSIT",
     "year": 2,
     "section": "B",
     "age": 20,
-    "email": "pedro@example.com"
+    "email": "fiona@example.com"
   }
 ]
