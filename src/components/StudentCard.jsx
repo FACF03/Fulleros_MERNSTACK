@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-export default function Student({
+export default function StudentCard({
   id,
   name,
   studentNumber,

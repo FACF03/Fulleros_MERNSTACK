@@ -1,5 +1,5 @@
 import students from "../data/students.json";
-import Student from "../components/Student";
+import StudentCard from "../components/StudentCard";
 
 export default function Students() {
   return (
