@@ -1,19 +1,75 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
+import { useState } from "react";
+
 import Navbar from "./components/Navbar";
-import Home from "./pages/Home";
+import StudentCard from "./components/StudentCard";
+import StudentForm from "./pages/StudentForm";
 import Students from "./pages/Students";
 import StudentDetails from "./pages/StudentDetails";
 
+import StudentData from "./data/students.json";
+
+
 export default function App() {
+  const [counter, setCounter] = useState(0);
+  const [information, setInformation] = useState(StudentData);
+
   return (
-    <BrowserRouter>
+    <>
       <Navbar />
 
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/students" element={<Students />} />
-        <Route path="/students/:id" element={<StudentDetails />} />
+        <Route
+          path="/"
+          element={
+            <div className="p-5">
+              <h1 className="text-2xl font-bold mb-4">
+                My App
+              </h1>
+
+              <p className="mb-3">
+                Counter: {counter}
+              </p>
+
+              <button
+                className="bg-blue-500 hover:bg-blue-700 text-white font-bold p-2 rounded"
+                onClick={() => setCounter(counter + 1)}
+              >
+                Increase Counter
+              </button>
+            </div>
+          }
+        />
+
+        <Route
+          path="/students"
+          element={
+            <Students
+              information={information}
+              counter={counter}
+            />
+          }
+        />
+
+        <Route
+          path="/add-student"
+          element={
+            <StudentForm
+              information={information}
+              setInformation={setInformation}
+            />
+          }
+        />
+
+        <Route
+          path="/students/:id"
+          element={
+            <StudentDetails
+              information={information}
+            />
+          }
+        />
       </Routes>
-    </BrowserRouter>
+    </>
   );
 }

@@ -1,12 +1,13 @@
-import students from "../data/students.json";
 import StudentCard from "../components/StudentCard";
 
-export default function Students() {
+export default function Students({ information, counter }) {
   return (
     <div>
       <h1>Students</h1>
 
-      {students.map((student) => (
+      <p>Counter: {counter}</p>
+
+      {information.map((student) => (
         <StudentCard
           key={student.id}
           id={student.id}
