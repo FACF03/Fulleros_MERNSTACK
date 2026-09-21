@@ -6,6 +6,8 @@ export default function Navbar() {
       <Link to="/">Home</Link>
       <Link to="/students">Students</Link>
       <Link to="/add-student">Add Student</Link>
+      <Link to="/teachers">Teachers</Link>
+      <Link to="/add-teacher">Add Teacher</Link>
     </nav>
   );
 }

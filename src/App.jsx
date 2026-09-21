@@ -2,17 +2,20 @@ import { Routes, Route } from "react-router-dom";
 import { useState } from "react";
 
 import Navbar from "./components/Navbar";
-import StudentCard from "./components/StudentCard";
 import StudentForm from "./pages/StudentForm";
 import Students from "./pages/Students";
 import StudentDetails from "./pages/StudentDetails";
 
-import StudentData from "./data/students.json";
+import AddTeacher from "./pages/AddTeacher";
+import Teachers from "./pages/Teachers";
 
+import StudentData from "./data/students.json";
+import TeacherData from "./data/Teachers.json";
 
 export default function App() {
   const [counter, setCounter] = useState(0);
   const [information, setInformation] = useState(StudentData);
+  const [teachers, setTeachers] = useState(TeacherData);
 
   return (
     <>
@@ -66,6 +69,25 @@ export default function App() {
           element={
             <StudentDetails
               information={information}
+            />
+          }
+        />
+
+        <Route
+          path="/teachers"
+          element={
+            <Teachers
+              teachers={teachers}
+            />
+          }
+        />
+
+        <Route
+          path="/add-teacher"
+          element={
+            <AddTeacher
+              teachers={teachers}
+              setTeachers={setTeachers}
             />
           }
         />
